@@ -1,17 +1,18 @@
-# COMMENTWISE – The Digital Detective
+<img width="871" height="528" alt="image" src="https://github.com/user-attachments/assets/592cd356-056f-4589-b4dd-e81dd59e6d84" /># COMMENTWISE – The Digital Detective
 
 Educational 2D Detective Adventure Game tentang etika komunikasi digital dan komentar kasar di media sosial.
 
-## Cara Menjalankan di Komputer (Windows / VS Code)
 
-1. Ekstrak seluruh isi folder ini ke `D:\COMMENTWISE`
-2. Buka terminal (PowerShell atau Git Bash) di folder `D:\COMMENTWISE`
-3. Install dependencies:
-   ```bash
-   npm install
-   ```
-4. Jalankan development server:
-   ```bash
-   npm run dev
-   ```
-5. Buka alamat localhost yang muncul di browser (biasanya `http://localhost:5173`).
+Tugas Besar Etika Profesi
+
+Kelompok 12
+
+Nama Anggota:
+
+1. Mutiara Yuni (251401016)
+2. Echa Yunda Rahayu (251401106)
+3. M. Fakhri Hamizan (251401115)
+
+
+## Link Website:
+https://commentwise.vercel.app/
